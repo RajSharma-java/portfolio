@@ -1,0 +1,59 @@
+# Just copy-paste
+
+ real designs.
+
+Find components, copy prompts, and ship polished UI with your AI agent.
+
+## Used by 4,669,876 builders. From indie makers to the world's largest product teams
+
+![Google logo](https://21st.dev/landing/logos/google.svg) Google
+
+Google![Meta logo](https://21st.dev/landing/logos/meta.svg) Meta
+
+Meta![NVIDIA logo](https://21st.dev/landing/logos/nvidia.svg) NVIDIA
+
+NVIDIA![ByteDance logo](https://21st.dev/landing/logos/bytedance.svg) ByteDance
+
+ByteDance![Shopify logo](https://21st.dev/landing/logos/shopify.svg) Shopify
+
+Shopify![PayPal logo](https://21st.dev/landing/logos/paypal.svg) PayPal
+
+PayPal### Startups:
+
+![Vercel logo](https://21st.dev/landing/logos/vercel.svg) Vercel
+
+Vercel![Lovable logo](https://21st.dev/landing/logos/lovable.svg) Lovable
+
+Lovable![Webflow logo](https://21st.dev/landing/logos/webflow.svg) Webflow
+
+Webflow![Razorpay logo](https://21st.dev/landing/logos/razorpay.svg) Razorpay
+
+Razorpay![Mistral AI logo](https://21st.dev/landing/logos/mistralai.svg) Mistral AI
+
+Mistral AI![Nubank logo](https://21st.dev/landing/logos/nubank.svg) Nubank
+
+Nubank![Atlassian logo](https://21st.dev/landing/logos/atlassian.svg) Atlassian
+
+Atlassian## More than components
+
+## Built for how you ship
+
+Paste it in the terminal and the source lands in your repo
+
+The same prompt as a task, and Codex ships it as a diff
+
+Paste it in chat and the exact UI appears in your project
+
+![](https://21st.dev/landing/avatar-ravi.png) Shimmer Button
+
+Shimmer Button### Real code, ready to ship
+
+React and Tailwind on shadcn/ui conventions. Every component is source that lands in your repo, yours to edit
+
+![](https://21st.dev/landing/avatar-ravi.png)
+
+Number Ticker
+
+### Save it for later
+
+Bookmark any component into your lists, your own or shared with your team, and pull it back up in one click

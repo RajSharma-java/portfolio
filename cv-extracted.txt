@@ -1,0 +1,82 @@
+Rajkumar Sharma
+India
+♂phone +91 9118693042 ✉ rajx07dev@gmail.com /linkedin linkedin.com/in/rajsharma /github github.com/rajsharma-java s
+Career Objective:
+• Results-driven Java Developer with 2+ year of experience in designing and developing scalable backend applications
+using Spring Boot, Spring Security, JWT, and MySQL. Proficient in building secure RESTful APIs, implementing
+RBAC, and optimizing database performance. Seeking to contribute technical expertise to enterprise-level projects while
+continuously advancing in backend and microservices architecture.
+Technical Skills
+Languages: Core Java, OOPs, JDBC, Advanced Java, HTML/CSS, BootStrap, SQL
+Technologies/Frameworks: SpringBoot, Spring MVC, Spring JPA, microservices,Open AI, RBAC, Swagger, GitHub.
+Developer Tools: VS Code, Eclipse, Intellij idea, Postman, MySQL, Database Design Normalization, Docker
+Experience
+Hexawarre Software Pvt. Ltd. May 2026 – Present
+Java Developer Lucknow, U.P
+• Worked as a Backend Developer on 4+ production projects across ERP, Dating, and Astrology domains,
+using Java, Spring Boot, REST APIs, MySQL, JPA/Hibernate, and Spring Security.
+• Built a complete Dating Platform backend from scratch, implementing authentication, user profiles, likes and
+matches, subscriptions, payments, notifications, and real-time chat using WebSocket/STOMP.
+• Built 2 Astrology platform backends from scratch, developing REST APIs, business logic, database architecture,
+third-party astrology API integrations, Kundli generation, PDF/report generation, and other astrology-related services.
+• Developed backend modules for an ERP system, implementing REST APIs, database entities, business logic, and
+workflow automation for enterprise operations.
+• Implemented secure authentication and authorization using Spring Security, JWT, and OAuth2, along with
+protected REST APIs and role-based access control.
+• Integrated third-party services including Razorpay, Firebase/FCM, AWS S3, and external APIs for payments,
+push notifications, file storage, and application functionality.
+• Designed database schemas, entity relationships, service layers, repositories, and REST controllers, while troubleshooting
+production issues, database constraints, API failures, and deployment-related problems.
+Singhora Textile Private Limited (Zensacle) March 2026 – May 2026
+Java Developer Ludhiana, Punjab
+• Worked on APS project at Zenscale Technologies platform zensacle.in
+• Developed an AI-powered report summarization feature to convert textile production data into actionable insights,
+reducing manual reporting effort.
+• Contributed to production planning modules for textile manufacturing workflows, improving operational efficiency and
+automation.
+Papaya Coders Private Limited January 2024 – February 2026
+Java Developer Lucknow, Uttar Pardesh
+• Developed and maintained scalable RESTful APIs using Spring Boot for HRMS and Ziavii (Salon
+Management) applications, supporting enterprise-level workflows.
+• Integrated and optimized MySQL databases with efficient query design, improving data performance and consistency
+by 25%.
+• Implemented Spring Security and JWT-based authentication to ensure secure user access, API protection, and
+role-based authorization.
+• Implemented Role-Based Access Control (RBAC) and service-layer validations to deliver secure, reliable, and
+enterprise-grade backend solutions.
+Education
+Goel Institute of Technology and Management 2024
+Bachelor of Technology in Computer Science and Engineering :CGPA – 8.18 Lucknow,Uttar pardesh, India
+
+Projects
+Vynk – Dating Application Backend 2026
+• Built a complete Spring Boot–based Dating Platform backend from scratch, implementing email/mobile
+OTP-based authentication with third-party API integration for secure login and registration.
+• Designed dynamic user profile management with AWS S3 integration for profile image uploads, ensuring scalable
+and reliable media storage.
+• Implemented like/match algorithm with real-time Firebase push notifications, triggering instant match alerts
+when mutual likes occur between users.
+• Integrated WebSocket-based real-time chat for instant messaging between matched users, improving user
+engagement and communication reliability.
+• Developed subscription-based plan management with automated scheduler jobs for plan expiry checks, ensuring
+accurate and timely subscription lifecycle handling.
+• Integrated Google Play and Apple In-App payment gateways with webhook-based payment verification for
+secure and reliable subscription purchase confirmation.
+• Implemented API rate limiting to prevent abuse and ensure fair usage, improving overall system stability and
+security.
+Astrology Consultation Platform – Backend 2026
+• Built a Spring Boot–based Astrology Platform backend supporting dual user flows — Astrologer onboarding
+(registration, interview-based verification, and profile setup with per-minute consultation pricing) and User
+registration for astrology consultations.
+• Implemented wallet-based consultation system enabling users to connect with astrologers via chat, voice call,
+and video call, with real-time balance deduction based on per-minute charges.
+• Integrated WebSocket-based real-time communication to power live chat, call signaling, and consultation session
+management between users and astrologers.
+• Developed an admin-managed Pooja slot booking system — enabling slot creation by admin, user booking
+requests, and admin-side approval workflow for scheduling religious ceremonies.
+• Built core astrology functionality modules including Kundli generation, Panchang, and Kundli Matching
+services with third-party astrology API integrations.
+• Implemented an e-commerce product module allowing users to browse and purchase astrology-related products,
+with Razorpay payment gateway integration for secure transactions.
+• Designed RESTful APIs, database schemas, and service layers to support scalable multi-role (User, Astrologer,
+Admin) backend operations.
